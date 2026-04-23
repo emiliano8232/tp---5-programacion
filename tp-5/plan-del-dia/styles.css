@@ -1,0 +1,221 @@
+/* =====================
+   Reset & Base
+   ===================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f5f5;
+  color: #333;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* =====================
+   Header
+   ===================== */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.logo {
+  width: 64px;
+  height: 64px;
+}
+
+.header-text {
+  flex: 1;
+  text-align: center;
+}
+
+.tp5 {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.tp5-sub {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* =====================
+   Intro
+   ===================== */
+.main {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.intro {
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* =====================
+   Grid Layout
+   ===================== */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  background: #e0e0e0;
+  padding: 16px;
+  border-radius: 4px;
+}
+
+.right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* =====================
+   Cards
+   ===================== */
+.card {
+  border-radius: 6px;
+  padding: 20px 22px;
+  position: relative;
+  overflow: hidden;
+}
+
+.card--green {
+  background-color: #4caf50;
+  color: #fff;
+}
+
+.card--white {
+  background-color: #fff;
+  color: #333;
+  border: 1px solid #ddd;
+}
+
+.card--large {
+  min-height: 320px;
+}
+
+/* =====================
+   Corner Dots
+   ===================== */
+.corner-dot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #388e3c;
+}
+
+.corner-dot.top-left    { top: 8px;    left: 8px; }
+.corner-dot.top-right   { top: 8px;    right: 8px; }
+.corner-dot.bottom-left { bottom: 8px; left: 8px; }
+.corner-dot.bottom-right{ bottom: 8px; right: 8px; }
+
+.dot--green {
+  background: #4caf50;
+}
+
+/* =====================
+   Card Icons
+   ===================== */
+.card-icon {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.card-icon img {
+  width: 60px;
+  height: 60px;
+}
+
+.card-icon-small {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.card-icon-small img {
+  width: 44px;
+  height: 44px;
+}
+
+/* =====================
+   Titles
+   ===================== */
+.card-title {
+  font-size: 1.9rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 16px;
+  color: #fff;
+}
+
+.card-title--green {
+  color: #4caf50;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+/* =====================
+   Schedule List
+   ===================== */
+.schedule {
+  list-style: none;
+  font-size: 0.88rem;
+}
+
+.schedule li {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 4px;
+  align-items: baseline;
+}
+
+.time {
+  min-width: 44px;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+.activity {
+  font-weight: 400;
+}
+
+.activity.bold {
+  font-weight: 700;
+}
+
+.activity.indent {
+  margin-left: 56px;
+}
+
+/* =====================
+   Bullet Lists
+   ===================== */
+.bullets {
+  list-style: disc;
+  padding-left: 18px;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: #444;
+}
+
+.bullets li {
+  margin-bottom: 6px;
+}
+
+/* =====================
+   Responsive
+   ===================== */
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
